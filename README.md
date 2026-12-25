@@ -10,3 +10,7 @@ Arquitectura de defensa en profundidad y self-healing para una clínica ficticia
 [Ver informe](proyecto-titulo/proyecto-titulo.pdf)
 
 [Ver código del proyecto](https://github.com/trisol2023/Clinica-SanAurelio-Security)
+## Stack SOC defensivo
+Despliegue de proxy Squid, IDS Suricata y HIDS OSSEC.
+
+[Ver informe](soc-stack/squid-suricata-ossec.pdf)
