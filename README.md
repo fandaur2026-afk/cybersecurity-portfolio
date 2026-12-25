@@ -20,3 +20,5 @@ Despliegue de proxy Squid, IDS Suricata y HIDS OSSEC.
 - [Windows Server Core y WinRM](windows-fundamentos/server-core-winrm.pdf)
 - [Active Directory, OUs y control de accesos](windows-fundamentos/active-directory.pdf)
 - [GPO, mapeo de red, software e IIS](windows-fundamentos/gpo-iis.pdf)
+## Hardening de servidores
+- [Hardening de AlmaLinux: SELinux y SSH seguro](linux-hardening/hardening-almalinux.pdf)
