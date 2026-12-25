@@ -16,3 +16,7 @@ Despliegue de proxy Squid, IDS Suricata y HIDS OSSEC.
 [Ver informe](soc-stack/squid-suricata-ossec.pdf)
 ## Seguridad de redes y web
 - [Arquitectura defensiva con FortiGate y FortiWeb](redes-y-web/fortigate-fortiweb.pdf)
+## Fundamentos de Windows
+- [Windows Server Core y WinRM](windows-fundamentos/server-core-winrm.pdf)
+- [Active Directory, OUs y control de accesos](windows-fundamentos/active-directory.pdf)
+- [GPO, mapeo de red, software e IIS](windows-fundamentos/gpo-iis.pdf)
