@@ -4,3 +4,9 @@
 Laboratorio con Sysmon, Wazuh, n8n, Telegram y Jira. Detecta una alerta, la clasifica por prioridad, avisa y crea un ticket.
 
 [Ver informe](soc-automation-lab/automatizacion-alertas-soc.pdf)
+## Proyecto de título
+Arquitectura de defensa en profundidad y self-healing para una clínica ficticia.
+
+[Ver informe](proyecto-titulo/proyecto-titulo.pdf)
+
+[Ver código del proyecto](https://github.com/trisol2023/Clinica-SanAurelio-Security)
