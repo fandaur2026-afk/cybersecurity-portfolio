@@ -14,3 +14,5 @@ Arquitectura de defensa en profundidad y self-healing para una clínica ficticia
 Despliegue de proxy Squid, IDS Suricata y HIDS OSSEC.
 
 [Ver informe](soc-stack/squid-suricata-ossec.pdf)
+## Seguridad de redes y web
+- [Arquitectura defensiva con FortiGate y FortiWeb](redes-y-web/fortigate-fortiweb.pdf)
