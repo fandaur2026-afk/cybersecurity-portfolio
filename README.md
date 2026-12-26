@@ -23,7 +23,7 @@ Despliegue de proxy Squid, IDS Suricata y HIDS OSSEC.
 ## Hardening de servidores
 - [Hardening de AlmaLinux: SELinux y SSH seguro](linux-hardening/hardening-almalinux.pdf)
 ## Investigaciones de alertas SOC (LetsDefend)
-[Ver informes](practice)
+[Ver informes](Practice)
 
 ## Laboratorios de CyberDefenders
-[Ver informes](cyberdefenders)
+[Ver informes](Challenges)
