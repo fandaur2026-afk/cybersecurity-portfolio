@@ -30,6 +30,8 @@ Despliegue de proxy Squid, IDS Suricata y HIDS OSSEC.
 
 ## Laboratorios de CyberDefenders
 [Ver informes](Challenges)
-Busco trabajo como analista SOC. Aquí muestro proyectos de detección de alertas, análisis de incidentes, redes y pentesting.
+
+
+## Busco trabajo como analista SOC. Aquí muestro proyectos de detección de alertas, análisis de incidentes, redes y pentesting.
 
 **Contacto:** fandaur2025@gmail.com · https://www.linkedin.com/in/fabrizzio-andaur-sanchez-165ba7283/
